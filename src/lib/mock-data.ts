@@ -303,6 +303,7 @@ export const imoveisLeilao: Imovel[] = [
 
 // Histórico de arrematações para análise regional
 export const historicoArremates: HistoricoArremate[] = [
+  // Londrina - PR
   {
     id: 'h1',
     cidade: 'Londrina',
@@ -352,6 +353,220 @@ export const historicoArremates: HistoricoArremate[] = [
     valorArremate: 315000,
     percentualDesconto: 30,
     dataLeilao: '2023-12-05',
+    banco: 'Bradesco',
+    situacao: 'desocupado'
+  },
+  {
+    id: 'h5',
+    cidade: 'Londrina',
+    estado: 'PR',
+    bairro: 'Zona Norte',
+    tipoImovel: 'terreno',
+    valorAvaliacao: 380000,
+    valorArremate: 228000,
+    percentualDesconto: 40,
+    dataLeilao: '2023-11-18',
+    banco: 'Santander',
+    situacao: 'desocupado'
+  },
+  {
+    id: 'h6',
+    cidade: 'Londrina',
+    estado: 'PR',
+    bairro: 'Centro',
+    tipoImovel: 'comercial',
+    valorAvaliacao: 195000,
+    valorArremate: 136500,
+    percentualDesconto: 30,
+    dataLeilao: '2023-11-05',
+    banco: 'Banrisul',
+    situacao: 'desocupado'
+  },
+  {
+    id: 'h7',
+    cidade: 'Londrina',
+    estado: 'PR',
+    bairro: 'Jardim das Américas',
+    tipoImovel: 'casa',
+    valorAvaliacao: 410000,
+    valorArremate: 246000,
+    percentualDesconto: 40,
+    dataLeilao: '2023-10-22',
+    banco: 'Caixa Econômica Federal',
+    situacao: 'ocupado'
+  },
+  {
+    id: 'h8',
+    cidade: 'Londrina',
+    estado: 'PR',
+    bairro: 'Gleba Palhano',
+    tipoImovel: 'apartamento',
+    valorAvaliacao: 520000,
+    valorArremate: 364000,
+    percentualDesconto: 30,
+    dataLeilao: '2023-10-10',
+    banco: 'Itaú',
+    situacao: 'desocupado'
+  },
+
+  // Curitiba - PR
+  {
+    id: 'h9',
+    cidade: 'Curitiba',
+    estado: 'PR',
+    bairro: 'Batel',
+    tipoImovel: 'apartamento',
+    valorAvaliacao: 680000,
+    valorArremate: 476000,
+    percentualDesconto: 30,
+    dataLeilao: '2024-01-20',
+    banco: 'Bradesco',
+    situacao: 'desocupado'
+  },
+  {
+    id: 'h10',
+    cidade: 'Curitiba',
+    estado: 'PR',
+    bairro: 'Centro',
+    tipoImovel: 'comercial',
+    valorAvaliacao: 420000,
+    valorArremate: 252000,
+    percentualDesconto: 40,
+    dataLeilao: '2024-01-08',
+    banco: 'Caixa Econômica Federal',
+    situacao: 'desocupado'
+  },
+  {
+    id: 'h11',
+    cidade: 'Curitiba',
+    estado: 'PR',
+    bairro: 'Água Verde',
+    tipoImovel: 'casa',
+    valorAvaliacao: 890000,
+    valorArremate: 623000,
+    percentualDesconto: 30,
+    dataLeilao: '2023-12-15',
+    banco: 'Santander',
+    situacao: 'desocupado'
+  },
+  {
+    id: 'h12',
+    cidade: 'Curitiba',
+    estado: 'PR',
+    bairro: 'Portão',
+    tipoImovel: 'apartamento',
+    valorAvaliacao: 380000,
+    valorArremate: 266000,
+    percentualDesconto: 30,
+    dataLeilao: '2023-11-28',
+    banco: 'Banco do Brasil',
+    situacao: 'ocupado'
+  },
+
+  // São Paulo - SP
+  {
+    id: 'h13',
+    cidade: 'São Paulo',
+    estado: 'SP',
+    bairro: 'Vila Mariana',
+    tipoImovel: 'apartamento',
+    valorAvaliacao: 850000,
+    valorArremate: 595000,
+    percentualDesconto: 30,
+    dataLeilao: '2024-01-25',
+    banco: 'Itaú',
+    situacao: 'desocupado'
+  },
+  {
+    id: 'h14',
+    cidade: 'São Paulo',
+    estado: 'SP',
+    bairro: 'Mooca',
+    tipoImovel: 'casa',
+    valorAvaliacao: 720000,
+    valorArremate: 432000,
+    percentualDesconto: 40,
+    dataLeilao: '2024-01-12',
+    banco: 'Caixa Econômica Federal',
+    situacao: 'ocupado'
+  },
+  {
+    id: 'h15',
+    cidade: 'São Paulo',
+    estado: 'SP',
+    bairro: 'Tatuapé',
+    tipoImovel: 'apartamento',
+    valorAvaliacao: 620000,
+    valorArremate: 434000,
+    percentualDesconto: 30,
+    dataLeilao: '2023-12-18',
+    banco: 'Bradesco',
+    situacao: 'desocupado'
+  },
+  {
+    id: 'h16',
+    cidade: 'São Paulo',
+    estado: 'SP',
+    bairro: 'Centro',
+    tipoImovel: 'comercial',
+    valorAvaliacao: 980000,
+    valorArremate: 588000,
+    percentualDesconto: 40,
+    dataLeilao: '2023-11-30',
+    banco: 'Santander',
+    situacao: 'desocupado'
+  },
+
+  // Rio de Janeiro - RJ
+  {
+    id: 'h17',
+    cidade: 'Rio de Janeiro',
+    estado: 'RJ',
+    bairro: 'Copacabana',
+    tipoImovel: 'apartamento',
+    valorAvaliacao: 920000,
+    valorArremate: 644000,
+    percentualDesconto: 30,
+    dataLeilao: '2024-01-18',
+    banco: 'Banco do Brasil',
+    situacao: 'desocupado'
+  },
+  {
+    id: 'h18',
+    cidade: 'Rio de Janeiro',
+    estado: 'RJ',
+    bairro: 'Tijuca',
+    tipoImovel: 'casa',
+    valorAvaliacao: 780000,
+    valorArremate: 468000,
+    percentualDesconto: 40,
+    dataLeilao: '2023-12-22',
+    banco: 'Caixa Econômica Federal',
+    situacao: 'ocupado'
+  },
+  {
+    id: 'h19',
+    cidade: 'Rio de Janeiro',
+    estado: 'RJ',
+    bairro: 'Botafogo',
+    tipoImovel: 'apartamento',
+    valorAvaliacao: 680000,
+    valorArremate: 476000,
+    percentualDesconto: 30,
+    dataLeilao: '2023-11-15',
+    banco: 'Itaú',
+    situacao: 'desocupado'
+  },
+  {
+    id: 'h20',
+    cidade: 'Rio de Janeiro',
+    estado: 'RJ',
+    bairro: 'Centro',
+    tipoImovel: 'comercial',
+    valorAvaliacao: 1200000,
+    valorArremate: 720000,
+    percentualDesconto: 40,
+    dataLeilao: '2023-10-28',
     banco: 'Bradesco',
     situacao: 'desocupado'
   }

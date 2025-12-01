@@ -1,7 +1,8 @@
 'use client';
 
 import { useState, useMemo } from 'react';
-import { Sparkles, TrendingUp, MapPin, Filter } from 'lucide-react';
+import { Sparkles, TrendingUp, MapPin, Filter, User, LogIn } from 'lucide-react';
+import Link from 'next/link';
 import SearchFilters from '@/components/custom/search-filters';
 import PropertyCard from '@/components/custom/property-card';
 import { imoveisLeilao } from '@/lib/mock-data';
@@ -121,14 +122,35 @@ export default function Home() {
                 </p>
               </div>
             </div>
-            <div className="hidden md:flex items-center gap-6 text-sm">
-              <div className="flex items-center gap-2 text-gray-600 dark:text-gray-400">
-                <MapPin className="w-4 h-4" />
-                <span>Todo o Brasil</span>
+            <div className="flex items-center gap-4">
+              <div className="hidden md:flex items-center gap-6 text-sm">
+                <Link
+                  href="/historico"
+                  className="flex items-center gap-2 text-gray-600 dark:text-gray-400 hover:text-purple-600 dark:hover:text-purple-400 transition-colors"
+                >
+                  <TrendingUp className="w-4 h-4" />
+                  <span>Histórico</span>
+                </Link>
+                <div className="flex items-center gap-2 text-gray-600 dark:text-gray-400">
+                  <MapPin className="w-4 h-4" />
+                  <span>Todo o Brasil</span>
+                </div>
               </div>
-              <div className="flex items-center gap-2 text-gray-600 dark:text-gray-400">
-                <TrendingUp className="w-4 h-4" />
-                <span>{imoveisLeilao.length} imóveis</span>
+              <div className="flex items-center gap-2">
+                <Link
+                  href="/auth/login"
+                  className="flex items-center gap-2 px-4 py-2 text-sm font-medium text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+                >
+                  <LogIn className="w-4 h-4" />
+                  <span className="hidden sm:inline">Entrar</span>
+                </Link>
+                <Link
+                  href="/auth/registro"
+                  className="flex items-center gap-2 px-4 py-2 text-sm font-semibold bg-gradient-to-r from-blue-600 to-indigo-600 text-white rounded-lg hover:from-blue-700 hover:to-indigo-700 transition-all shadow-md hover:shadow-lg"
+                >
+                  <User className="w-4 h-4" />
+                  <span className="hidden sm:inline">Criar conta</span>
+                </Link>
               </div>
             </div>
           </div>
@@ -145,6 +167,10 @@ export default function Home() {
           <p className="text-lg text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
             Busca unificada em todos os bancos e leiloeiros do Brasil. Análise inteligente com IA para decisões seguras.
           </p>
+          <div className="inline-flex items-center gap-2 bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-6 py-3 rounded-full text-sm font-semibold shadow-lg">
+            <Sparkles className="w-4 h-4" />
+            <span>Plano Premium por apenas R$ 19,90/mês</span>
+          </div>
         </div>
 
         {/* Filtros de Busca */}

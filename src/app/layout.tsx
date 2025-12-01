@@ -17,8 +17,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Criado com a Lasy",
-  description: "Projeto criado com Lasy AI",
+  title: "Leilões IA - Busca Inteligente de Imóveis",
+  description: "Encontre os melhores imóveis em leilão com análise de IA. Facilidade, rapidez e segurança nas suas arrematações.",
 };
 
 export default function RootLayout({
